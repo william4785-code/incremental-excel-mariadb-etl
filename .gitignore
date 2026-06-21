@@ -1,0 +1,35 @@
+# Environment and credentials
+.env
+.Renviron
+
+# R files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Confidential source files and exports
+data/
+raw_data/
+source_files/
+archives/
+private/
+outputs/
+reports/
+*.xlsx
+*.xls
+*.csv
+*.tsv
+*.zip
+*.sql
+*.dump
+
+# Temporary extraction files
+tmp/
+temp/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
